@@ -12,7 +12,7 @@ Desarrollador Web | Desarrollador de Software Jr. | Diseñador UX/UI | Diseñado
 </h3>
 
 <p align="center">
-  Creando soluciones digitales mediante el diseño, la creatividad, la tecnología y el desarrollo de software.
+  Creando soluciones digitales mediante el diseño, la creatividad, el desarrollo de software y la inteligencia artificial.
 </p>
 
 <p align="center">
@@ -35,11 +35,15 @@ Soy desarrollador web, diseñador gráfico, diseñador UX/UI y productor multime
 
 Actualmente estudio Tecnología en Desarrollo de Software en la Universidad Nacional Abierta y a Distancia (UNAD), fortaleciendo mis conocimientos en programación, arquitectura de software, desarrollo frontend, bases de datos e ingeniería de software.
 
+Integro herramientas de inteligencia artificial como ChatGPT (GPT), Google Gemini y Claude Code en mis flujos de trabajo profesionales para optimizar tiempos de desarrollo, mejorar la productividad, automatizar tareas repetitivas y apoyar procesos técnicos y creativos.
+
 Mi experiencia profesional y competencias técnicas incluyen:
 
 - Desarrollo web y soluciones digitales.
 - Fundamentos de programación y desarrollo de software.
 - Desarrollo frontend con HTML, CSS y JavaScript.
+- Desarrollo de software asistido por inteligencia artificial.
+- Prompt engineering y optimización de flujos de trabajo con IA.
 - Diseño gráfico y comunicación visual.
 - Branding e identidad corporativa.
 - Diseño UX/UI y prototipado interactivo.
@@ -50,10 +54,10 @@ Mi experiencia profesional y competencias técnicas incluyen:
 - Automatización de procesos comerciales.
 - Marketing digital y campañas publicitarias.
 - Optimización del rendimiento web y SEO.
-- Pruebas automatizadas e integración continua en proyectos de aprendizaje.
+- Pruebas automatizadas e integración continua.
 - Fundador de Nexxo Agencia.
 
-Combino creatividad, tecnología y programación para desarrollar soluciones digitales funcionales, visualmente atractivas y orientadas a objetivos comerciales.
+Combino creatividad, tecnología, programación e inteligencia artificial para desarrollar soluciones digitales funcionales, visualmente atractivas y orientadas a objetivos comerciales.
 
 Disponible para oportunidades laborales en desarrollo de software Junior, desarrollo frontend, desarrollo web, diseño gráfico y UX/UI.
 
@@ -77,6 +81,15 @@ Disponible para oportunidades laborales en desarrollo de software Junior, desarr
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
 ![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?style=for-the-badge&logo=githubpages&logoColor=white)
 ![VS Code](https://img.shields.io/badge/Visual_Studio_Code-007ACC?style=for-the-badge&logoColor=white)
+
+### Inteligencia artificial y productividad
+
+![ChatGPT](https://img.shields.io/badge/ChatGPT_--_GPT-10A37F?style=for-the-badge&logoColor=white)
+![Google Gemini](https://img.shields.io/badge/Google_Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logoColor=white)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-7C3AED?style=for-the-badge&logoColor=white)
+![Desarrollo asistido por IA](https://img.shields.io/badge/Desarrollo_Asistido_por_IA-2563EB?style=for-the-badge)
+![Automatización](https://img.shields.io/badge/Automatizacion-059669?style=for-the-badge)
 
 ### Tecnologías en aprendizaje
 
@@ -117,6 +130,58 @@ Disponible para oportunidades laborales en desarrollo de software Junior, desarr
 ![Google Analytics](https://img.shields.io/badge/Google_Analytics-E37400?style=for-the-badge&logo=googleanalytics&logoColor=white)
 ![Google Search Console](https://img.shields.io/badge/Google_Search_Console-458CF5?style=for-the-badge&logo=googlesearchconsole&logoColor=white)
 ![SEO](https://img.shields.io/badge/SEO-16A34A?style=for-the-badge)
+
+---
+
+## Desarrollo asistido por inteligencia artificial y productividad
+
+Integro la inteligencia artificial en mis flujos de trabajo profesionales para mejorar la eficiencia, optimizar tiempos de desarrollo, reducir tareas repetitivas y apoyar la creación de soluciones digitales de calidad.
+
+### Herramientas de inteligencia artificial
+
+| Herramienta | Aplicaciones profesionales |
+|---|---|
+| ChatGPT (GPT) | Programación asistida, depuración, documentación técnica, automatización y resolución de problemas |
+| Google Gemini | Investigación, análisis de información, generación de ideas y productividad |
+| Claude Code | Análisis de repositorios, programación asistida, refactorización, revisión de código y flujos de desarrollo |
+
+### Desarrollo de software asistido por IA
+
+- Programación y desarrollo de software asistido por IA.
+- Generación, análisis y refactorización de código.
+- Depuración y resolución de problemas técnicos.
+- Apoyo en la planificación de arquitectura de software.
+- Creación y validación de pruebas automatizadas.
+- Apoyo en la revisión de código y calidad de software.
+- Generación de documentación técnica y archivos README.
+- Análisis de repositorios y planificación de desarrollo.
+- Optimización de flujos de trabajo de programación.
+
+### Optimización de tiempos y automatización
+
+- Reducción de tareas manuales repetitivas.
+- Optimización de tiempos de desarrollo y producción.
+- Prompt engineering e instrucciones estructuradas.
+- Investigación tecnológica y análisis de información.
+- Planificación de proyectos y organización de tareas.
+- Automatización de flujos de trabajo digitales.
+- Mejora de la productividad en proyectos técnicos y creativos.
+
+### Inteligencia artificial aplicada al diseño y la comunicación
+
+- Generación de ideas y conceptos creativos.
+- Investigación UX/UI y planificación de interfaces.
+- Optimización de procesos de diseño gráfico.
+- Planificación y generación de contenido digital.
+- Conceptualización publicitaria y desarrollo de campañas.
+- Planificación de producción audiovisual.
+- Optimización de procesos de producción creativa.
+
+### Uso responsable de la inteligencia artificial
+
+Utilizo la inteligencia artificial como complemento de mis conocimientos de programación, pensamiento crítico, creatividad y criterio profesional.
+
+Mi enfoque prioriza la comprensión del código, la revisión de resultados generados por IA, la validación de funcionalidades, la protección de información sensible y la ejecución de pruebas antes de implementar soluciones.
 
 ---
 
@@ -182,7 +247,6 @@ Sistema automatizado de descuentos promocionales para WooCommerce, inspirado en 
 - Restricción de cupones durante promociones.
 - Conservación de precios originales.
 - Integración mediante hooks de WooCommerce.
-- Programación orientada a objetos.
 - 9 pruebas unitarias automatizadas aprobadas.
 - Integración continua con GitHub Actions.
 - Validación de sintaxis en diferentes versiones de PHP.
@@ -204,7 +268,6 @@ Sistema automatizado de descuentos promocionales para WooCommerce, inspirado en 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
 ![Pruebas](https://img.shields.io/badge/Pruebas-14_Aprobadas-brightgreen)
-[![CI](https://github.com/andrewforest-dev/promotional-countdown/actions/workflows/javascript-validation.yml/badge.svg?branch=main)](https://github.com/andrewforest-dev/promotional-countdown/actions)
 
 Aplicación frontend dinámica diseñada para automatizar la presentación visual de campañas promocionales recurrentes.
 
@@ -241,7 +304,7 @@ Aplicación frontend dinámica diseñada para automatizar la presentación visua
 | Promotional Countdown | JavaScript | 14 |
 | **Total** | | **77** |
 
-Estos proyectos de aprendizaje demuestran la aplicación práctica de fundamentos de programación, lógica de negocio, arquitectura modular, validación de datos, pruebas automatizadas y despliegue de aplicaciones.
+Estos proyectos demuestran la aplicación práctica de fundamentos de programación, lógica de negocio, arquitectura modular, validación de datos, pruebas automatizadas y despliegue de aplicaciones.
 
 ---
 
@@ -260,6 +323,10 @@ Estos proyectos de aprendizaje demuestran la aplicación práctica de fundamento
 | Control de versiones | Git y GitHub |
 | Integración continua | GitHub Actions |
 | Despliegue | GitHub Pages |
+| Inteligencia artificial | ChatGPT (GPT), Google Gemini y Claude Code |
+| Desarrollo asistido por IA | Programación, depuración, refactorización y revisión de código |
+| Prompt Engineering | Instrucciones estructuradas y optimización de prompts |
+| Optimización de procesos | Automatización y reducción de tiempos mediante IA |
 | Desarrollo web | WordPress, Elementor y diseño responsive |
 | Comercio electrónico | WooCommerce, Shopify y pasarelas de pago |
 | Diseño UX/UI | Figma, wireframes y prototipado |
@@ -275,7 +342,7 @@ Estos proyectos de aprendizaje demuestran la aplicación práctica de fundamento
 
 ## Experiencia en diseño gráfico y multimedia
 
-Mi trayectoria creativa me permite integrar el desarrollo tecnológico con la comunicación visual, la experiencia de usuario y la producción de contenido digital.
+Mi trayectoria creativa me permite integrar el desarrollo tecnológico con la comunicación visual, la experiencia de usuario, la inteligencia artificial y la producción de contenido digital.
 
 ### Diseño gráfico
 
@@ -285,6 +352,7 @@ Mi trayectoria creativa me permite integrar el desarrollo tecnológico con la co
 - Diseño de contenido para redes sociales.
 - Comunicación visual corporativa y comercial.
 - Conceptualización creativa.
+- Optimización de procesos creativos mediante IA.
 
 ### Diseño UX/UI
 
@@ -294,6 +362,7 @@ Mi trayectoria creativa me permite integrar el desarrollo tecnológico con la co
 - Diseño de dashboards y productos digitales.
 - Diseño web adaptable.
 - Experiencias digitales centradas en el usuario.
+- Investigación y planificación de interfaces asistida por IA.
 
 ### Producción audiovisual
 
@@ -303,6 +372,7 @@ Mi trayectoria creativa me permite integrar el desarrollo tecnológico con la co
 - Motion graphics y composición audiovisual.
 - Fotografía y creación de contenido.
 - Edición mediante Premiere Pro, After Effects y CapCut.
+- Planificación de contenidos y producción asistida por IA.
 
 ### Marketing digital
 
@@ -312,6 +382,7 @@ Mi trayectoria creativa me permite integrar el desarrollo tecnológico con la co
 - Estrategias de captación de clientes.
 - Diseño y optimización de landing pages.
 - Analítica digital y seguimiento del rendimiento.
+- Conceptualización publicitaria y estrategias de contenido asistidas por IA.
 
 ---
 
@@ -368,6 +439,11 @@ Formación en diseño gráfico, producción audiovisual, comunicación digital y
 - Fortalecer mis conocimientos en React y TypeScript.
 - Desarrollar aplicaciones web Full Stack.
 - Implementar buenas prácticas de calidad de software.
+- Mejorar mis flujos de desarrollo asistido por inteligencia artificial.
+- Ampliar mis conocimientos en prompt engineering.
+- Aprender a implementar agentes de IA en entornos de desarrollo de software.
+- Explorar flujos de arquitectura, revisión de código y pruebas asistidas por IA.
+- Mejorar la productividad mediante la integración responsable de inteligencia artificial.
 - Integrar diseño gráfico y desarrollo tecnológico.
 - Crear productos digitales funcionales e intuitivos.
 - Participar en proyectos colaborativos y de código abierto.
@@ -390,7 +466,7 @@ Actualmente estoy interesado en oportunidades profesionales como:
 - Editor de Video.
 - Webmaster.
 
-Mi perfil combina experiencia profesional en diseño gráfico, desarrollo web, producción audiovisual y comunicación digital con mi formación en desarrollo de software.
+Mi perfil combina experiencia profesional en diseño gráfico, desarrollo web, producción audiovisual y comunicación digital con mi formación en desarrollo de software y el uso de herramientas de inteligencia artificial para optimizar procesos técnicos y creativos.
 
 ---
 
@@ -405,9 +481,9 @@ Mi perfil combina experiencia profesional en diseño gráfico, desarrollo web, p
 ---
 
 <p align="center">
-  <i>Construyendo experiencias digitales mediante la tecnología, la creatividad y el aprendizaje continuo.</i>
+  <i>Construyendo experiencias digitales mediante la tecnología, la creatividad, la inteligencia artificial y el aprendizaje continuo.</i>
 </p>
 
 <p align="center">
-  <strong>Diseñar. Desarrollar. Crear. Probar. Mejorar.</strong>
+  <strong>Diseñar. Desarrollar. Automatizar. Crear. Probar. Mejorar.</strong>
 </p>
