@@ -1,3 +1,4 @@
+
 <p align="center">
   <a href="README.md">🇺🇸 English</a>
   |
@@ -11,7 +12,7 @@ Web Developer | Junior Software Developer | UX/UI Designer | Graphic Designer
 </h3>
 
 <p align="center">
-  Building digital solutions through design, creativity, technology and software development.
+  Building digital solutions through design, creativity, software development and artificial intelligence.
 </p>
 
 <p align="center">
@@ -34,11 +35,15 @@ I'm a Web Developer, Graphic Designer, UX/UI Designer and Multimedia Producer ba
 
 Currently studying Software Development at Universidad Nacional Abierta y a Distancia (UNAD), expanding my knowledge in programming, software architecture, frontend development, databases and software engineering.
 
+I integrate artificial intelligence tools such as ChatGPT (GPT), Google Gemini and Claude Code into my professional workflows to optimize development time, improve productivity, automate repetitive tasks and support technical and creative processes.
+
 My professional experience and technical skills include:
 
 - Web development and digital solutions.
 - Software development and programming fundamentals.
 - Frontend development with HTML, CSS and JavaScript.
+- AI-assisted software development.
+- Prompt engineering and AI workflow optimization.
 - Graphic design and visual communication.
 - Branding and visual identity.
 - UX/UI design and interactive prototyping.
@@ -52,7 +57,7 @@ My professional experience and technical skills include:
 - Automated unit testing and continuous integration.
 - Founder of Nexxo Agencia.
 
-I combine creativity, technology and programming to develop functional, visually engaging and business-oriented digital solutions.
+I combine creativity, technology, programming and artificial intelligence to develop functional, visually engaging and business-oriented digital solutions.
 
 Open to Junior Software Developer, Frontend Developer, Web Developer, Graphic Designer and UX/UI opportunities.
 
@@ -76,6 +81,15 @@ Open to Junior Software Developer, Frontend Developer, Web Developer, Graphic De
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
 ![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?style=for-the-badge&logo=githubpages&logoColor=white)
 ![VS Code](https://img.shields.io/badge/Visual_Studio_Code-007ACC?style=for-the-badge&logoColor=white)
+
+### Artificial Intelligence & Productivity
+
+![ChatGPT](https://img.shields.io/badge/ChatGPT_--_GPT-10A37F?style=for-the-badge&logoColor=white)
+![Google Gemini](https://img.shields.io/badge/Google_Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logoColor=white)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-7C3AED?style=for-the-badge&logoColor=white)
+![AI Assisted Development](https://img.shields.io/badge/AI_Assisted_Development-2563EB?style=for-the-badge&logoColor=white)
+![Workflow Automation](https://img.shields.io/badge/Workflow_Automation-059669?style=for-the-badge&logoColor=white)
 
 ### Currently Learning
 
@@ -116,6 +130,58 @@ Open to Junior Software Developer, Frontend Developer, Web Developer, Graphic De
 ![Google Analytics](https://img.shields.io/badge/Google_Analytics-E37400?style=for-the-badge&logo=googleanalytics&logoColor=white)
 ![Google Search Console](https://img.shields.io/badge/Google_Search_Console-458CF5?style=for-the-badge&logo=googlesearchconsole&logoColor=white)
 ![SEO](https://img.shields.io/badge/SEO-16A34A?style=for-the-badge&logoColor=white)
+
+---
+
+## AI-Assisted Development & Productivity
+
+I integrate artificial intelligence into my professional workflows to improve efficiency, optimize development time, reduce repetitive tasks and support the creation of high-quality digital solutions.
+
+### AI Tools
+
+| Tool | Professional Applications |
+|---|---|
+| ChatGPT (GPT) | Programming assistance, debugging, technical documentation, automation and problem-solving |
+| Google Gemini | Research, information analysis, creative ideation and productivity |
+| Claude Code | Repository analysis, AI-assisted coding, refactoring, code review and development workflows |
+
+### AI-Assisted Software Development
+
+- AI-assisted coding and software development.
+- Code generation, analysis and refactoring.
+- Debugging and technical problem-solving.
+- Support for software architecture planning.
+- Automated test creation and validation.
+- Code review and quality assurance support.
+- Technical documentation and README creation.
+- Repository analysis and development planning.
+- Optimization of development workflows.
+
+### Workflow Optimization & Automation
+
+- Reduction of repetitive manual tasks.
+- Optimization of development and production time.
+- Prompt engineering and structured instructions.
+- Technical research and information analysis.
+- Project planning and task organization.
+- Automation of digital workflows.
+- Productivity improvement across technical and creative projects.
+
+### AI in Design & Digital Communication
+
+- Creative ideation and concept development.
+- UX/UI research and interface planning.
+- Graphic design workflow optimization.
+- Digital content planning and generation.
+- Advertising concepts and campaign development.
+- Audiovisual production planning.
+- Optimization of creative production processes.
+
+### Responsible AI Usage
+
+I use artificial intelligence as a complement to programming fundamentals, critical thinking, creativity and professional judgment.
+
+My approach emphasizes understanding the code, reviewing AI-generated outputs, validating functionality, protecting sensitive information and applying appropriate testing before implementation.
 
 ---
 
@@ -185,6 +251,8 @@ An automated promotional discount system for WooCommerce, inspired by a real bus
 
 **Technologies:** PHP, WordPress and WooCommerce.
 
+**Development status:** Prototype with automated unit tests. Full WooCommerce integration testing remains pending.
+
 <p>
   <a href="https://github.com/andrewforest-dev/woocommerce-auto-discount">
     <img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white"/>
@@ -253,6 +321,10 @@ The portfolio demonstrates practical experience with programming fundamentals, b
 | Version Control | Git and GitHub |
 | Continuous Integration | GitHub Actions |
 | Deployment | GitHub Pages |
+| Artificial Intelligence | ChatGPT (GPT), Google Gemini and Claude Code |
+| AI-Assisted Development | Coding assistance, debugging, refactoring and code review |
+| Prompt Engineering | Structured prompts and task-oriented AI instructions |
+| Workflow Optimization | AI-assisted automation and time optimization |
 | Web Development | WordPress, Elementor and responsive websites |
 | E-commerce | WooCommerce, Shopify and payment integrations |
 | UX/UI Design | Figma, wireframes, prototyping and responsive interfaces |
@@ -268,7 +340,7 @@ The portfolio demonstrates practical experience with programming fundamentals, b
 
 ## Graphic Design & Multimedia Experience
 
-My creative background allows me to combine software development with visual communication, user experience and digital content production.
+My creative background allows me to combine software development with visual communication, user experience, artificial intelligence and digital content production.
 
 ### Graphic Design
 
@@ -278,6 +350,7 @@ My creative background allows me to combine software development with visual com
 - Social media content design.
 - Corporate and commercial communication.
 - Creative concepts and visual storytelling.
+- AI-assisted creative workflow optimization.
 
 ### UX/UI Design
 
@@ -287,6 +360,7 @@ My creative background allows me to combine software development with visual com
 - Dashboard and digital product design.
 - Responsive web design.
 - User-centered digital experiences.
+- AI-assisted research and interface planning.
 
 ### Audiovisual Production
 
@@ -296,6 +370,7 @@ My creative background allows me to combine software development with visual com
 - Motion graphics and audiovisual composition.
 - Photography and digital content creation.
 - Editing with Premiere Pro, After Effects and CapCut.
+- AI-assisted content planning and production workflows.
 
 ### Digital Marketing
 
@@ -305,6 +380,7 @@ My creative background allows me to combine software development with visual com
 - Lead generation strategies.
 - Landing page design and optimization.
 - Digital analytics and performance monitoring.
+- AI-assisted advertising concepts and content strategies.
 
 ---
 
@@ -361,6 +437,11 @@ Academic training in graphic design, audiovisual production, digital communicati
 - Improve my skills in React and TypeScript.
 - Develop full-stack web applications.
 - Strengthen automated testing and software quality practices.
+- Improve my AI-assisted software development workflows.
+- Expand my knowledge of prompt engineering.
+- Learn how to implement AI agents in software development environments.
+- Explore AI-assisted architecture, code review and testing workflows.
+- Improve productivity through responsible AI integration.
 - Combine graphic design and software development.
 - Create intuitive and visually engaging digital products.
 - Contribute to collaborative and open-source projects.
@@ -383,7 +464,7 @@ I'm currently interested in professional opportunities as:
 - Video Editor.
 - Webmaster.
 
-I combine my professional experience in graphic design, web development, audiovisual production and digital communication with my growing software engineering skills to create functional, visually engaging and business-oriented digital solutions.
+I combine my professional experience in graphic design, web development, audiovisual production and digital communication with my growing software engineering skills and AI-assisted workflows to create functional, visually engaging and business-oriented digital solutions.
 
 ---
 
@@ -398,9 +479,9 @@ I combine my professional experience in graphic design, web development, audiovi
 ---
 
 <p align="center">
-  <i>Building digital experiences through technology, creativity and continuous learning.</i>
+  <i>Building digital experiences through technology, creativity, artificial intelligence and continuous learning.</i>
 </p>
 
 <p align="center">
-  <strong>Design. Develop. Create. Test. Improve.</strong>
+  <strong>Design. Develop. Automate. Create. Test. Improve.</strong>
 </p>
